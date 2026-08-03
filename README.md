@@ -21,3 +21,4 @@ env\Scripts\activate --windows direct vs code
 pip install flask
 pip freeze > requirements.txt
 pip install -r requirements.txt
+go to source control click on changes button and type started backend flask and click sync changes and then click commit
