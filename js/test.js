@@ -32,3 +32,20 @@ function greetStudent(name){
     console.log("Hello "+name+", welcome to NRIIT Learning Management System")
 }
 greetStudent(student_name)
+
+//write a unction to square a number
+function square(number){
+    return number*number;
+}
+console.log(square(5));
+
+//write a function to odd or even number
+function checkOddEven(num){
+    if (num%2 === 0){
+        return "even";
+    }
+    else{
+        return "odd";
+    }
+}
+console.log("Check if 7 is odd or even: ",checkOddEven(7));
