@@ -22,3 +22,12 @@ pip install flask
 pip freeze > requirements.txt
 pip install -r requirements.txt
 go to source control click on changes button and type started backend flask and click sync changes and then click commit
+
+
+check your env activate
+no such file or directory
+python -m venv env
+python3 app.py --- no module flask
+. env/bin/activate
+pip install flask
+python3 app.py
