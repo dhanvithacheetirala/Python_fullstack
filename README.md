@@ -31,6 +31,7 @@ python3 app.py --- no module flask
 . env/bin/activate
 pip install flask
 python3 app.py
+<<<<<<< HEAD
 SQL Basics
 dbms-->database management system rdbms-relational database management system
 
@@ -125,3 +126,8 @@ JOIN
 Display the customer's first name along with the item they ordered. Display the customer's first name and shipping status. Display customer name, item, order amount, and shipping status together using JOINs.
 
 g
+=======
+
+
+https://github.com/SriramMurugesan/Python_fullstack12
+>>>>>>> 1002078aebd4ca316ce3d67cf29a0900067a6da6
